@@ -191,3 +191,43 @@ const products = [
 
 
 export default products;
+
+
+
+
+
+
+// const [products, setProducts] = useState(() => {
+//   const saved = localStorage.getItem("products");
+//   return saved ? JSON.parse(saved) : [
+//     { name: "Women Ring", category: "Accessories", price: "PKR 200", stock: 124 },
+//     { name: "Necklace", category: "Jewelry", price: "PKR 500", stock: 60 },
+//   ];
+// });
+
+
+
+// const [showForm, setShowForm] = useState(false);
+
+// const [newProduct, setNewProduct] = useState({
+//   name: "",
+//   category: "",
+//   price: "",
+//   stock: ""
+// });
+
+
+
+// const handleAddProduct = () => {
+//   if (!newProduct.name || !newProduct.category) return;
+
+//   const updatedProducts = [...products, newProduct];
+
+//   setProducts(updatedProducts);
+//   localStorage.setItem("products", JSON.stringify(updatedProducts));
+
+//   setNewProduct({ name: "", category: "", price: "", stock: "" });
+//   setShowForm(false);
+// };
+
+// export default products;
