@@ -621,7 +621,6 @@ function Admin() {
                                             <td className="p-2">{c.phone}</td>
                                             <td className="p-2">{c.address}</td>
                                             <td className="p-2 space-x-2">
-                                                <button className="px-2 py-1 bg-yellow-400 rounded text-sm">Edit</button>
                                                 <button
                                                     onClick={() => handleEditCustomer(c)}
                                                     className="px-2 py-1 bg-yellow-400 rounded text-sm"
@@ -650,4 +649,3 @@ function Admin() {
     );
 }
 
-export default Admin;
