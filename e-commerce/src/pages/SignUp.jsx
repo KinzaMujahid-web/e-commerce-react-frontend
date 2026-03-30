@@ -51,7 +51,7 @@ function SignUp() {
         {/* Right */}
         <div className="hidden md:block">
           <img
-            src="./assets/AMISTA.png"
+            src="src/assets/AMISTA.png"
             alt="logo"
             className="w-full h-full object-cover"
           />

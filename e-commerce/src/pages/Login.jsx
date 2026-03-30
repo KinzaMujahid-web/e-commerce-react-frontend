@@ -53,7 +53,7 @@ function Login() {
         {/* Right */}
         <div className="">
           <img
-            src="../assets/AMISTA.png"
+            src="src/assets/AMISTA.png"
             alt="logo"
             className="w-full h-full object-cover"
           />
